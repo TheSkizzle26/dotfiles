@@ -1,0 +1,13 @@
+[32m  INFO[0m: Launching config: "/home/timo/.config/quickshell/shell.qml"
+[32m  INFO[0m: Shell ID: "513eef34a751158ca0c19641b867da18" Path ID "513eef34a751158ca0c19641b867da18"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/jop49wsft/log.qslog"
+[33m  WARN[97m scene[0m: @shell.qml[102:-1]: TypeError: Cannot read property 'name' of undefined
+[33m  WARN[97m scene[0m: @shell.qml[100:-1]: TypeError: Cannot read property 'number' of null
+[33m  WARN[97m scene[0m: @shell.qml[102:-1]: TypeError: Cannot read property 'name' of undefined
+[33m  WARN[97m scene[0m: @shell.qml[100:-1]: TypeError: Cannot read property 'number' of null
+[33m  WARN[97m scene[0m: @shell.qml[102:-1]: TypeError: Cannot read property 'name' of undefined
+[33m  WARN[97m scene[0m: @shell.qml[100:-1]: TypeError: Cannot read property 'number' of null
+[33m  WARN[97m scene[0m: @shell.qml[102:-1]: TypeError: Cannot read property 'name' of undefined
+[33m  WARN[97m scene[0m: @shell.qml[100:-1]: TypeError: Cannot read property 'number' of null
+[33m  WARN[97m scene[0m: @shell.qml[120:13]: Unable to assign QQmlListReference to QQuickItem*
+[32m  INFO[0m: Configuration Loaded
