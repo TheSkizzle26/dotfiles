@@ -289,6 +289,8 @@ exec_always easyeffects -w
 default_border pixel 2
 hide_edge_borders smart
 
+font Maple Mono NF 10
+
 # my minimize script
 bindsym $mod+Shift+minus exec bash -l -c "sway_minimize send"
 bindsym $mod+minus exec bash -l -c "sway_minimize_gui"
