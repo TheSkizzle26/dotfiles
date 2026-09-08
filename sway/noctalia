@@ -1,7 +1,7 @@
 set $primary            #ea9a97
 set $on_primary         #232136
 set $secondary          #9ccfd8
-set $tertiary           #3e8fb0
+set $tertiary           #32758f
 set $error              #eb6f92
 set $surface            #232136
 set $on_surface         #e0def4

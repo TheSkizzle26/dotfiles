@@ -239,9 +239,12 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86AudioLowerVolume+Shift exec pactl set-sink-volume \@DEFAULT_SINK@ -1%
     bindsym --locked XF86AudioRaiseVolume+Shift exec pactl set-sink-volume \@DEFAULT_SINK@ +1%
     bindsym --locked XF86AudioMicMute exec pactl set-source-mute \@DEFAULT_SOURCE@ toggle
-    bindsym XF86AudioNext exec playerctl next
-    bindsym XF86AudioPrev exec playerctl previous
-    bindsym XF86AudioPlay exec playerctl play-pause
+    # bindsym XF86AudioNext exec playerctl next
+    # bindsym XF86AudioPrev exec playerctl previous
+    # bindsym XF86AudioPlay exec playerctl play-pause
+    bindsym XF86AudioNext exec noctalia msg media next
+    bindsym XF86AudioPrev exec noctalia msg media previous
+    bindsym XF86AudioPlay exec noctalia msg media toggle
     # Special keys to adjust brightness via brightnessctl
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
@@ -305,4 +308,3 @@ exec flameshot
 include /etc/sway/config.d/*
 
 include ~/.config/sway/noctalia
-
